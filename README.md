@@ -46,11 +46,11 @@ Five external benchmarks score between 90.50% and 96.97% AUROC. The ROC curves b
 ## Latest work
 
 <!-- latest-work:start -->
-- Nov 27, 2026: Keep the chat across pages and add a hand-off row ([ahmed-3m.github.io #302](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/302))
-- Nov 27, 2026: Tune glm-5.4 token headroom, harden RWR guardrail, and add proxy canary ([ahmed-3m.github.io #298](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/298))
-- Nov 27, 2026: Label fallback answers and count Genie and outbound-link events ([ahmed-3m.github.io #300](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/300))
-- Nov 27, 2026: Add eight suggested questions with prepared answers ([ahmed-3m.github.io #297](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/297))
-- Nov 27, 2026: Smart news carousel arrows, /news tag filters, and full-view back navigation ([ahmed-3m.github.io #299](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/299))
+- Nov 28, 2026: Publish the prompt file and check its figures (spec 007, PR 1) ([ahmed-3m.github.io #316](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/316))
+- Nov 27, 2026: OG image lock, qualified titles, empty baseline (spec 008, PR B2) ([ahmed-3m.github.io #314](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/314))
+- Nov 27, 2026: Migrate site figures to formatClaim (spec 008, PR B1) ([ahmed-3m.github.io #313](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/313))
+- Nov 27, 2026: Figure check with shrink-only baseline (spec 008, PR A) ([ahmed-3m.github.io #309](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/309))
+- Nov 27, 2026: Stamp initial concise history state and sync /news query links ([ahmed-3m.github.io #304](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/304))
 <!-- latest-work:end -->
 
 ## Activity
