@@ -4,26 +4,28 @@
   <img src="assets/hero-light.svg" alt="Ahmed Mohammed, AI/ML Engineer, Linz, Austria. M.Sc. AI, JKU Linz." width="100%">
 </picture>
 
-I build reliable vision and agentic AI systems that pair probabilistic models with deterministic guardrails, across industrial print inspection, diffusion OOD detection, and LLM and agent tooling. Based in Linz, Austria, open to AI/ML engineer roles and available now (eligible for Austria's Rot-Weiß-Rot Karte für Studienabsolventen — no labour-market test).
+I build reliable computer vision and agentic AI systems that pair probabilistic models with deterministic guardrails — across industrial print inspection, diffusion OOD detection, and LLM/agent tooling. M.Sc. AI from JKU Linz (thesis graded 1 under Prof. Sepp Hochreiter), based in Linz, Austria, available full time now (eligible for Austria's Rot-Weiß-Rot Karte für Studienabsolventen — no labour-market test).
 
-[Portfolio](https://ahmed-3m.github.io/) · [CV (PDF)](https://ahmed-3m.github.io/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/ahmed-3m/) · [Hugging Face](https://huggingface.co/ahmed-3m) · [W&B](https://wandb.ai/ahmed-mu-0593) · [Thesis PDF](https://ahmed-3m.github.io/Mohammed_Ahmed_Thesis_Diffusion_OOD_Detection.pdf) · [ORCID](https://orcid.org/0009-0004-8934-1270)
+[Portfolio](https://ahmed-3m.github.io/) ([DE](https://ahmed-3m.github.io/?lang=de)) · [CV (PDF)](https://ahmed-3m.github.io/cv.pdf) · [Email](mailto:ahmed.mo.0595@gmail.com) · [Book a call](https://calendly.com/ahmed-3m) · [LinkedIn](https://www.linkedin.com/in/ahmed-3m/) · [Hugging Face](https://huggingface.co/ahmed-3m) · [W&B](https://wandb.ai/ahmed-mu-0593) · [Thesis PDF](https://ahmed-3m.github.io/Mohammed_Ahmed_Thesis_Diffusion_OOD_Detection.pdf) · [ORCID](https://orcid.org/0009-0004-8934-1270) · [AI News](https://ahmed-3m.github.io/news/)
 
 ## What I do
 
-- **Applied machine learning.** Python, PyTorch, Lightning, Diffusers, YOLOv8 and Weights & Biases, from experiment design to results that hold up across seeds.
-- **LLM products.** Multi-provider routing, vector memory, scheduled jobs and evals behind an assistant in invitation-only beta.
+- **Applied machine learning & computer vision.** Python, PyTorch, Lightning, Diffusers, YOLOv8m and Weights & Biases, from experiment design to results that hold up across seeds.
+- **LLM products.** Multi-provider routing, `pgvector` memory, scheduled jobs and deterministic scheduling behind an assistant in invitation-only beta.
 - **Agent tooling.** Deterministic checks and workflows for AI coding agents. I build with Claude Code and Copilot openly, and my TypeScript and web work is AI-assisted.
 
 ## Selected work
 
 | Project | What it is |
 |---|---|
-| [**mergeproof**](https://github.com/ahmed-3m/mergeproof) | Checks AI-agent pull requests against configured deterministic merge requirements (`MERGE`, `RETRY`, `HUMAN`) with `0` LLM calls, so the agent being judged cannot talk its way past the gate. Passing deterministic checks does not guarantee defect-free code. |
-| [**Sihem**](https://sihem-pwa.pages.dev/) | Assistant for habits and daily routines in invitation-only beta on Telegram and PWA (with a native Kotlin/Jetpack Compose Android app in private testing), built around a deterministic `generators → arbiter → composer` loop and `pgvector` memory. Solo side project, accepted into the tech2b incubator in Linz. Code is private. |
-| [**DiffusionOOD**](https://github.com/ahmed-3m/DiffusionOOD) | M.Sc. thesis code (graded 1). A conditional diffusion model with a class-conditional separation loss reaches 99.03% ± 0.07% AUROC on CIFAR-10 airplane-vs-rest (binary, single ID class, 3-seed mean; +6.5 pp over 92.52% ± 11.07% baseline). |
-| [**InkjetOOD**](https://github.com/ahmed-3m/InkjetOOD) | The thesis method on industrial data: YOLOv8 plus a conditional diffusion classifier for print quality control, establishing a verified baseline of 0.8673 ± 0.0230 AUROC under 5-fold cross-validation on PROFACTOR's public `FTI_Zer0P` dataset. |
-| [**Elbostan Pazar bot**](https://github.com/ahmed-3m/Elbostan-Pazar-bot) | A Messenger bot that answers a real shop's customers about prices, hours and delivery. |
+| [**DiffusionOOD**](https://github.com/ahmed-3m/DiffusionOOD) | M.Sc. thesis code (graded 1). A conditional diffusion model with class-conditional separation loss reaches 99.03% ± 0.07% AUROC on CIFAR-10 airplane-vs-rest (binary, single ID class, 3-seed mean; +6.5 pp over 92.52% ± 11.07% baseline). [Case study](https://ahmed-3m.github.io/case-studies/diffusion-ood/) · [Weights](https://huggingface.co/ahmed-3m/DiffusionOOD) |
+| [**InkjetOOD**](https://github.com/ahmed-3m/InkjetOOD) | Two-stage industrial inspection pipeline (PROFACTOR Zer0P contract, continued at JKU): YOLOv8m plus a conditional diffusion classifier establishing a verified 0.8673 ± 0.0230 AUROC baseline under 5-fold CV on `FTI_Zer0P` (separation loss showed no statistically significant gain after Holm correction). [Case study](https://ahmed-3m.github.io/case-studies/inkjet-ood/) · [Weights](https://huggingface.co/ahmed-3m/InkjetOOD) |
+| [**mergeproof**](https://github.com/ahmed-3m/mergeproof) | Zero-dependency, LLM-free merge gate for AI-agent pull requests (`MERGE`, `RETRY`, `HUMAN`) with `0` LLM calls, so the agent being judged cannot talk its way past the gate. Passing deterministic checks does not guarantee defect-free code. [npm](https://www.npmjs.com/package/@ahmed-3m/mergeproof) · [Illustrative playground](https://ahmed-3m.github.io/?view=full#mergeproof-playground) |
+| [**Sihem**](https://ahmed-3m.github.io/case-studies/sihem/) | Independent side project (tech2b incubator, Linz): habits and daily-routines assistant in invitation-only beta on Telegram and PWA (with a native Kotlin/Jetpack Compose Android client in private testing), built around a deterministic `generators → arbiter → composer` loop and `pgvector` memory. Code is private during beta; public case study includes a 3-scenario walkthrough. |
+| [**Elbostan Pazar bot**](https://github.com/ahmed-3m/Elbostan-Pazar-bot) | A Facebook Messenger bot grounded in store facts that answers a real shop's customers about prices, hours and delivery. |
 | [**brainstorm2idea**](https://github.com/ahmed-3m/brainstorm2idea) and [**idea2prototype**](https://github.com/ahmed-3m/idea2prototype) | Zero-dependency tools that take a fuzzy idea to a linted brief, then to a tested prototype, with any coding agent. |
+
+<sub>Open-source repositories above are maintained for reproducibility and direct use; Sihem stays private while in invitation-only beta.</sub>
 
 <details>
 <summary><strong>The thesis result in one chart</strong></summary>
@@ -46,11 +48,11 @@ Five external benchmarks score between 90.50% and 96.97% AUROC. The ROC curves b
 ## Latest work
 
 <!-- latest-work:start -->
-- Nov 28, 2026: Publish the prompt file and check its figures (spec 007, PR 1) ([ahmed-3m.github.io #316](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/316))
-- Nov 27, 2026: OG image lock, qualified titles, empty baseline (spec 008, PR B2) ([ahmed-3m.github.io #314](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/314))
-- Nov 27, 2026: Migrate site figures to formatClaim (spec 008, PR B1) ([ahmed-3m.github.io #313](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/313))
-- Nov 27, 2026: Figure check with shrink-only baseline (spec 008, PR A) ([ahmed-3m.github.io #309](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/309))
-- Nov 27, 2026: Stamp initial concise history state and sync /news query links ([ahmed-3m.github.io #304](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/304))
+- Nov 29, 2026: Card permalinks, copy-link, RSS discovery, anti-fluff rule, and daily social draft ([ahmed-3m.github.io #333](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/333))
+- Nov 29, 2026: Align Selected work tab rail into balanced two-row layout ([ahmed-3m.github.io #335](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/335))
+- Nov 29, 2026: Support shareable ?lang= locale query parameter ([ahmed-3m.github.io #331](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/331))
+- Nov 29, 2026: Align Sihem and freelance role framing with CV ([ahmed-3m.github.io #330](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/330))
+- Nov 29, 2026: Keep v2 chat history within the Worker request limit ([ahmed-3m.github.io #334](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/334))
 <!-- latest-work:end -->
 
 ## Activity
@@ -60,3 +62,5 @@ Five external benchmarks score between 90.50% and 96.97% AUROC. The ROC curves b
   <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
   <img src="assets/activity-light.svg" alt="Bar chart of GitHub contributions per week over the last 12 months." width="100%">
 </picture>
+
+<!-- owner: ahmed-3m | last-reviewed: 2026-11-29 | review-on: role-change, major-release, new-paper, sihem-public-launch -->

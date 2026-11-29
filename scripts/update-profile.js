@@ -34,8 +34,8 @@ const QUERY = `query($login: String!, $search: String!) {
   }
 }`;
 
-// Housekeeping is left out, so the list shows work rather than release chores.
-const HOUSEKEEPING = /^(chore|ci|build|test|tests|style|docs|release)\b|^\w+\(ci\)|^merge\b/i;
+// Housekeeping and temporary reverts are left out, so the list shows real work rather than release chores.
+const HOUSEKEEPING = /^(chore|ci|build|test|tests|style|docs|release|revert)\b|^\w+\(ci\)|^merge\b/i;
 
 function latestWork(nodes) {
   return nodes
