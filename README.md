@@ -48,11 +48,11 @@ Five external benchmarks score between 90.50% and 96.97% AUROC. The ROC curves b
 ## Latest work
 
 <!-- latest-work:start -->
+- Nov 29, 2026: Restore the AI front desk button in the concise homepage hero ([ahmed-3m.github.io #342](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/342))
+- Nov 29, 2026: Feature both PROFACTOR inspection approaches on the portfolio homepage ([ahmed-3m.github.io #340](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/340))
 - Nov 29, 2026: Link RSS takes and verify publishing before sharing ([ahmed-3m.github.io #338](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/338))
 - Nov 29, 2026: Card permalinks, copy-link, RSS discovery, anti-fluff rule, and daily social draft ([ahmed-3m.github.io #333](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/333))
 - Nov 29, 2026: Align Selected work tab rail into balanced two-row layout ([ahmed-3m.github.io #335](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/335))
-- Nov 29, 2026: Support shareable ?lang= locale query parameter ([ahmed-3m.github.io #331](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/331))
-- Nov 29, 2026: Align Sihem and freelance role framing with CV ([ahmed-3m.github.io #330](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/330))
 <!-- latest-work:end -->
 
 ## Activity
