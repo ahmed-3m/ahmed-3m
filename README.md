@@ -48,11 +48,11 @@ Five external benchmarks score between 90.50% and 96.97% AUROC. The ROC curves b
 ## Latest work
 
 <!-- latest-work:start -->
-- Nov 29, 2026: Restore the AI front desk button in the concise homepage hero ([ahmed-3m.github.io #342](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/342))
-- Nov 29, 2026: Feature both PROFACTOR inspection approaches on the portfolio homepage ([ahmed-3m.github.io #340](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/340))
-- Nov 29, 2026: Link RSS takes and verify publishing before sharing ([ahmed-3m.github.io #338](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/338))
-- Nov 29, 2026: Card permalinks, copy-link, RSS discovery, anti-fluff rule, and daily social draft ([ahmed-3m.github.io #333](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/333))
-- Nov 29, 2026: Align Selected work tab rail into balanced two-row layout ([ahmed-3m.github.io #335](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/335))
+- Dec 4, 2026: Improve the Genie lamp contrast in cream mode ([ahmed-3m.github.io #362](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/362))
+- Dec 4, 2026: Give Genie a 3D orbit and a spinning lamp launcher ([ahmed-3m.github.io #358](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/358))
+- Dec 4, 2026: Replace Genie launcher orb with GenieMark and canvas opening animation ([ahmed-3m.github.io #359](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/359))
+- Dec 4, 2026: Add post on multilingual claim verification and zero-leak proxies ([ahmed-3m.github.io #361](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/361))
+- Dec 4, 2026: Fix wrapping and spacing in the EN/DE full-view hero ([ahmed-3m.github.io #357](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/357))
 <!-- latest-work:end -->
 
 ## Activity
