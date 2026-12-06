@@ -45,15 +45,6 @@ Five external benchmarks score between 90.50% and 96.97% AUROC. The ROC curves b
 
 </details>
 
-## Latest work
-
-<!-- latest-work:start -->
-- Dec 6, 2026: Drop legacy v1 request adapter (spec 007 PR 5) ([ahmed-3m.github.io #365](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/365))
-- Dec 5, 2026: Restore ProfilePage JSON-LD schema on /about/ ([ahmed-3m.github.io #363](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/363))
-- Dec 4, 2026: Improve the Genie lamp contrast in cream mode ([ahmed-3m.github.io #362](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/362))
-- Dec 4, 2026: Give Genie a 3D orbit and a spinning lamp launcher ([ahmed-3m.github.io #358](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/358))
-- Dec 4, 2026: Replace Genie launcher orb with GenieMark and canvas opening animation ([ahmed-3m.github.io #359](https://github.com/ahmed-3m/ahmed-3m.github.io/pull/359))
-<!-- latest-work:end -->
 
 ## Activity
 
