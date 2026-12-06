@@ -87,12 +87,12 @@ function thesis(theme) {
     parts.push(`<circle cx="${x(row.mean).toFixed(1)}" cy="${row.y}" r="8" fill="${row.colour}" stroke="${theme.surface}" stroke-width="2"/>`);
   }
 
-  const title = 'Separation loss raised mean AUROC from 92.52% to 99.03% and cut the spread between seeds from 11.07 to 0.07.';
+  const title = 'Separation loss raised mean AUROC on CIFAR-10 airplane-vs-rest (binary) from 92.52% to 99.03% and cut the spread between three seeds from 11.07 to 0.07.';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${title}">
 <title>${title}</title>
 <style>text{font-family:${FONT}}</style>
 <text x="${plotLeft}" y="32" font-size="24" font-weight="600" fill="${theme.ink}">Higher accuracy, and far less luck</text>
-<text x="${plotLeft}" y="60" font-size="18" fill="${theme.muted}">AUROC on CIFAR-10, mean ± SD over three seeds. Range cut off at 100%.</text>
+<text x="${plotLeft}" y="60" font-size="16" fill="${theme.muted}">AUROC on CIFAR-10 airplane-vs-rest (binary), mean ± SD over three seeds. Range cut off at 100%.</text>
 ${parts.join('\n')}
 </svg>
 `;
